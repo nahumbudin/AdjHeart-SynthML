@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="785197e3-dc59-4e8e-9be8-e9fb6ccdbe8e" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/AdjHeart-SynthML.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/audio_player.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset_defines.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset_engine.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ds_tab_layout.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hammond_dataset.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hammond_model.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/inference_core.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main_studio.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/raspi_http_bridge.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/raspi_synth_client.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/spectrogram_core.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/synth_models.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tab_dataset.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tab_inference.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tab_spectrograms.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tab_training.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tab_vectors.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/trainer_core.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/universal_dataset.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/workspace_manager.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 0
+}]]></component>
+  <component name="ProjectId" id="3N0TySaSX1M0AHTK8oK3iQ3UXaW" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Python.main_studio.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "master"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-48aec45f0201-746f403e7f0c-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-241.17011.127" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="785197e3-dc59-4e8e-9be8-e9fb6ccdbe8e" name="Changes" comment="" />
+      <created>1796383238438</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796383238438</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>

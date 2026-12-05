@@ -1,0 +1,14 @@
+"""
+Constants definitions that matches the Raspi Synth constants definitions.
+
+Author: Nahum Budin
+Date:   28-June-2026
+Version: 1.0 Initial.
+"""
+
+MODULE_ANALOG_SYNTH = 85                # _MOD_SYNTH_EVENT
+MODULE_AUDIO_RECORDER = 70              # _RECORDER_1_EVENT
+
+COMMAND_RECORDER_SET_MP3_PATH = 1000    # _SET_RECORDING_FILE_PATH_EVENT
+COMMAND_RECORDER_START_RECORDING = 1001 # _START_RECORDING_EVENT
+COMMAND_RECORDER_STOP_RECORDING = 1002  # _STOP_RECORDING_EVENT
