@@ -4,33 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="785197e3-dc59-4e8e-9be8-e9fb6ccdbe8e" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/AdjHeart-SynthML.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/audio_player.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/dataset_defines.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/dataset_engine.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ds_tab_layout.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hammond_dataset.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hammond_model.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/inference_core.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/main_studio.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/raspi_http_bridge.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/raspi_synth_client.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/spectrogram_core.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/synth_models.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tab_dataset.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tab_inference.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tab_spectrograms.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tab_training.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tab_vectors.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/trainer_core.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/universal_dataset.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/workspace_manager.py" afterDir="false" />
+    <list default="true" id="785197e3-dc59-4e8e-9be8-e9fb6ccdbe8e" name="Changes" comment="Initial commit">
+      <change afterPath="$PROJECT_DIR$/LICENSE.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -79,6 +55,15 @@
       <option name="presentableId" value="Default" />
       <updated>1796383238438</updated>
     </task>
+    <task id="LOCAL-00001" summary="Initial commit">
+      <option name="closed" value="true" />
+      <created>1796510567168</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1796510567168</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -91,5 +76,9 @@
         </entry>
       </map>
     </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Initial commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="Initial commit" />
   </component>
 </project>
